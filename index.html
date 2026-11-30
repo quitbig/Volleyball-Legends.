@@ -1,199 +1,40 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Volleyball Legends — Códigos e Novidades</title>
 <style>
 :root{--bg:#fff7ed;--card:#ffffff;--text:#1f2937;--muted:#6b7280;--accent:#ea580c;--accent-text:#ffffff;--blue:#1d4ed8;--border:#fed7aa;--code-bg:#fff1e0;--ok:#15803d;--bad:#b91c1c;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f172a;--card:#1e293b;--text:#f1f5f9;--muted:#94a3b8;--accent:#fb923c;--accent-text:#1c1917;--blue:#60a5fa;--border:#334155;--code-bg:#0f172a;--ok:#4ade80;--bad:#f87171;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0f172a;--card:#1e293b;--text:#f1f5f9;--muted:#94a3b8;--accent:#fb923c;--accent-text:#1c1917;--blue:#60a5fa;--border:#334155;--code-bg:#0f172a;--ok:#4ade80;--bad:#f87171;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
-.wrap{max-width:860px;margin:0 auto;padding:20px 16px 48px}
-header{text-align:center;padding:28px 0 18px}
-header .ball{font-size:3rem}
-h1{margin:4px 0;font-size:clamp(1.8rem,6vw,2.6rem);letter-spacing:-.02em}
-header p{margin:0;color:var(--muted)}
-h2{font-size:1.3rem;margin:32px 0 12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer;background:var(--accent);color:var(--accent-text);text-decoration:none}
-.btn.alt{background:transparent;color:var(--text);border:1px solid var(--border)}
-.btn.sm{padding:6px 10px;font-size:.85rem}
-.btn[disabled],.btn.off{opacity:.5;pointer-events:none}
-#discordBtn{background:#5865f2;color:#fff;font-size:1.05rem;padding:12px 22px;margin-top:16px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 16px;margin-bottom:10px}
-.code{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
-.code .main{flex:1 1 220px;min-width:0}
-.code code{display:inline-block;background:var(--code-bg);border:1px dashed var(--accent);border-radius:8px;padding:6px 12px;font:700 1.1rem ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
-.code .reward{display:block;color:var(--muted);font-size:.92rem;margin-top:4px}
-.tag{font-size:.75rem;font-weight:700;border-radius:99px;padding:2px 8px;margin-left:6px}
-.tag.ok{color:var(--ok);border:1px solid var(--ok)}
-.tag.bad{color:var(--bad);border:1px solid var(--bad)}
-.expired code{text-decoration:line-through;opacity:.55}
-.news h3{margin:0 0 2px;font-size:1.1rem}
-.news time{color:var(--muted);font-size:.8rem}
-.news p{margin:8px 0 0;white-space:pre-wrap}
-.empty{color:var(--muted);text-align:center;padding:18px}
-.actions{display:flex;gap:6px;margin-top:8px;width:100%}
-#admin{display:none;border:2px dashed var(--accent);border-radius:14px;padding:6px 16px 16px;margin-top:28px;background:var(--card)}
-#admin.on{display:block}
-#admin input,#admin textarea{width:100%;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:8px 10px;margin:4px 0}
-#admin h3{margin:16px 0 4px;font-size:1rem}
-#admin .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-#msg{margin-top:10px;font-size:.9rem;color:var(--muted)}
-footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:36px}
-#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--text);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}
-#toast.show{opacity:1}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}.wrap{max-width:860px;margin:0 auto;padding:20px 16px 48px}header{text-align:center;padding:28px 0 18px}header .ball{font-size:3rem}h1{margin:4px 0;font-size:clamp(1.8rem,6vw,2.6rem);letter-spacing:-.02em}header p{margin:0;color:var(--muted)}h2{font-size:1.3rem;margin:32px 0 12px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer;background:var(--accent);color:var(--accent-text);text-decoration:none}.btn.alt{background:transparent;color:var(--text);border:1px solid var(--border)}.btn.sm{padding:6px 10px;font-size:.85rem}.btn[disabled],.btn.off{opacity:.5;pointer-events:none}#discordBtn{background:#5865f2;color:#fff;font-size:1.05rem;padding:12px 22px;margin-top:16px}.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 16px;margin-bottom:10px}.code{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}.code .main{flex:1 1 220px;min-width:0}.code code{display:inline-block;background:var(--code-bg);border:1px dashed var(--accent);border-radius:8px;padding:6px 12px;font:700 1.1rem ui-monospace,Menlo,Consolas,monospace;word-break:break-all}.code .reward{display:block;color:var(--muted);font-size:.92rem;margin-top:4px}.tag{font-size:.75rem;font-weight:700;border-radius:99px;padding:2px 8px;margin-left:6px}.tag.ok{color:var(--ok);border:1px solid var(--ok)}.tag.bad{color:var(--bad);border:1px solid var(--bad)}.expired code{text-decoration:line-through;opacity:.55}.news h3{margin:0 0 2px;font-size:1.1rem}.news time{color:var(--muted);font-size:.8rem}.news p{margin:8px 0 0;white-space:pre-wrap}.empty{color:var(--muted);text-align:center;padding:18px}.actions{display:flex;gap:6px;margin-top:8px;width:100%}#admin{display:none;border:2px dashed var(--accent);border-radius:14px;padding:6px 16px 16px;margin-top:28px;background:var(--card)}#admin.on{display:block}#admin input,#admin textarea{width:100%;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:8px 10px;margin:4px 0}#admin h3{margin:16px 0 4px;font-size:1rem}#admin .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}#msg{margin-top:10px;font-size:.9rem;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:36px}#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--text);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}#toast.show{opacity:1}
 </style>
-</head>
-<body>
-<div class="wrap">
-  <header>
-    <div class="ball">🏐</div>
-    <h1>Volleyball Legends</h1>
-    <p>Códigos e novidades — copie, cole no jogo e bom jogo!</p>
-    <a id="discordBtn" class="btn" target="_blank" rel="noopener noreferrer">Entrar no Discord</a>
-  </header>
-
-  <section>
-    <h2>🎁 Códigos</h2>
-    <div id="codes"></div>
-  </section>
-
-  <section>
-    <h2>📰 Novidades da atualização</h2>
-    <div id="news"></div>
-  </section>
-
-  <div id="admin"></div>
-  <footer id="foot"></footer>
-</div>
-<div id="toast"></div>
-
-<script type="application/json" id="data">{"discord":"","updated":"","codes":[],"news":[]}</script>
-<script>
-(function(){
-  var state;
-  try{ state = JSON.parse(document.getElementById('data').textContent); }catch(e){ state = {}; }
-  state.codes = state.codes || []; state.news = state.news || []; state.discord = state.discord || '';
-  var isAdmin = false, dirty = false, artifactApi = null;
-
-  function el(t,c,x){ var e=document.createElement(t); if(c) e.className=c; if(x!==undefined) e.textContent=x; return e; }
-  function toast(t){ var n=document.getElementById('toast'); n.textContent=t; n.className='show'; setTimeout(function(){ n.className=''; },1600); }
-  function safeUrl(u){ return /^https:\/\/[^\s]+$/.test(u||''); }
-
-  function copy(text){
-    function fallback(){ var a=document.createElement('textarea'); a.value=text; a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select(); try{ document.execCommand('copy'); toast('Código copiado! ✅'); }catch(e){ toast('Copie manualmente'); } a.remove(); }
-    try{ navigator.clipboard.writeText(text).then(function(){ toast('Código copiado! ✅'); }, fallback); }catch(e){ fallback(); }
-  }
-
-  function markDirty(){ dirty = true; render(); }
-
-  function render(){
-    var d = document.getElementById('discordBtn');
-    if(safeUrl(state.discord)){ d.href = state.discord; d.textContent = '💬 Entrar no Discord'; d.classList.remove('off'); }
-    else { d.removeAttribute('href'); d.textContent = '💬 Discord em breve'; d.classList.add('off'); }
-
-    var cBox = document.getElementById('codes'); cBox.innerHTML = '';
-    var list = state.codes.map(function(c,i){ return {c:c,i:i}; }).sort(function(a,b){ return (a.c.expired?1:0)-(b.c.expired?1:0); });
-    if(!list.length) cBox.appendChild(el('div','card empty','Nenhum código no momento. Fique de olho na live! 👀'));
-    list.forEach(function(o){
-      var c=o.c, card=el('div','card code'+(c.expired?' expired':''));
-      var main=el('div','main');
-      var line=el('div'); line.appendChild(el('code',null,c.code));
-      line.appendChild(el('span','tag '+(c.expired?'bad':'ok'), c.expired?'EXPIRADO':'ATIVO'));
-      main.appendChild(line);
-      if(c.reward) main.appendChild(el('span','reward',c.reward));
-      card.appendChild(main);
-      var b=el('button','btn','📋 Copiar'); if(c.expired) b.disabled=true;
-      b.onclick=function(){ copy(c.code); };
-      card.appendChild(b);
-      if(isAdmin){
-        var a=el('div','actions');
-        var t=el('button','btn alt sm',c.expired?'Reativar':'Marcar como expirado'); t.onclick=function(){ c.expired=!c.expired; markDirty(); };
-        var r=el('button','btn alt sm','Remover'); r.onclick=function(){ state.codes.splice(o.i,1); markDirty(); };
-        a.appendChild(t); a.appendChild(r); card.appendChild(a);
-      }
-      cBox.appendChild(card);
-    });
-
-    var nBox = document.getElementById('news'); nBox.innerHTML = '';
-    if(!state.news.length) nBox.appendChild(el('div','card empty','As novidades da próxima atualização aparecem aqui.'));
-    state.news.forEach(function(n,i){
-      var card=el('div','card news');
-      card.appendChild(el('h3',null,n.title));
-      if(n.date){ var dt=new Date(n.date); card.appendChild(el('time',null,isNaN(dt)?n.date:dt.toLocaleDateString('pt-BR'))); }
-      if(n.text) card.appendChild(el('p',null,n.text));
-      if(isAdmin){
-        var a=el('div','actions'); var r=el('button','btn alt sm','Remover');
-        r.onclick=function(){ state.news.splice(i,1); markDirty(); };
-        a.appendChild(r); card.appendChild(a);
-      }
-      nBox.appendChild(card);
-    });
-
-    document.getElementById('foot').textContent = state.updated ? 'Atualizado em ' + new Date(state.updated).toLocaleString('pt-BR') : '';
-    if(isAdmin) renderAdmin();
-  }
-
-  function renderAdmin(){
-    var box=document.getElementById('admin'); box.className='on'; box.innerHTML='';
-    box.appendChild(el('h2',null,'🔧 Painel do dono (só você vê isto)'));
-
-    box.appendChild(el('h3',null,'Link do Discord'));
-    var di=el('input'); di.placeholder='https://discord.gg/seu-convite'; di.value=state.discord;
-    di.oninput=function(){ state.discord=di.value.trim(); dirty=true; var d=document.getElementById('discordBtn'); if(safeUrl(state.discord)){ d.href=state.discord; d.classList.remove('off'); d.textContent='💬 Entrar no Discord'; } };
-    box.appendChild(di);
-
-    box.appendChild(el('h3',null,'Novo código'));
-    var ci=el('input'); ci.placeholder='Código (ex.: LEGENDS2026)';
-    var ri=el('input'); ri.placeholder='Recompensa (ex.: 500 moedas)';
-    var cb=el('button','btn','➕ Adicionar código');
-    cb.onclick=function(){ var v=ci.value.trim(); if(!v){ ci.focus(); return; } state.codes.unshift({code:v,reward:ri.value.trim(),expired:false}); markDirty(); };
-    box.appendChild(ci); box.appendChild(ri); box.appendChild(cb);
-
-    box.appendChild(el('h3',null,'Nova novidade'));
-    var ti=el('input'); ti.placeholder='Título (ex.: Atualização 1.5)';
-    var tx=el('textarea'); tx.rows=4; tx.placeholder='Texto da novidade';
-    var nb=el('button','btn','➕ Adicionar novidade');
-    nb.onclick=function(){ var v=ti.value.trim(); if(!v){ ti.focus(); return; } state.news.unshift({title:v,text:tx.value.trim(),date:new Date().toISOString().slice(0,10)}); markDirty(); };
-    box.appendChild(ti); box.appendChild(tx); box.appendChild(nb);
-
-    var row=el('div','row'); row.style.marginTop='18px';
-    var pb=el('button','btn','🚀 Publicar alterações');
-    pb.onclick=publish;
-    row.appendChild(pb);
-    box.appendChild(row);
-    var m=el('p'); m.id='msg'; m.textContent=dirty?'Você tem alterações não publicadas. Clique em “Publicar alterações” para o público ver.':'Edite acima e clique em “Publicar alterações”.';
-    box.appendChild(m);
-  }
-
-  function buildDoc(){
-    var c=document.documentElement.cloneNode(true);
-    state.updated=new Date().toISOString();
-    c.querySelector('#data').textContent=JSON.stringify(state).replace(/</g,'\\u003c');
-    ['codes','news','admin','foot','toast'].forEach(function(id){ var e=c.querySelector('#'+id); if(e){ e.innerHTML=''; e.className=''; } });
-    return '<!doctype html>\n'+c.outerHTML;
-  }
-
-  function publish(){
-    var m=document.getElementById('msg');
-    if(!artifactApi){ m.textContent='Publicação indisponível aqui.'; return; }
-    m.textContent='Publicando…';
-    artifactApi.publish(buildDoc()).then(function(){ dirty=false; }).catch(function(e){ m.textContent='Não foi possível publicar: '+((e&&e.message)||'erro'); });
-  }
-
-  render();
-
-  if(window.claude && claude.use){
-    Promise.all([claude.use('user'), claude.use('artifact')]).then(function(r){
-      artifactApi=r[1];
-      if(r[0] && artifactApi) return r[0].isOwner();
-      return false;
-    }).then(function(own){ if(own){ isAdmin=true; render(); } }).catch(function(){});
-  }
-})();
-</script>
-</body>
-</html>
+</head><body><div class="wrap"><header><div class="ball">🏐</div><h1>Volleyball Legends</h1><p>Códigos e novidades — copie, cole no jogo e bom jogo!</p><a id="discordBtn" class="btn" target="_blank" rel="noopener noreferrer">Entrar no Discord</a></header><section><h2>🎁 Códigos</h2><div id="codes"></div></section><section><h2>📰 Novidades da atualização</h2><div id="news"></div></section><div id="admin"></div><footer id="foot"></footer></div><div id="toast"></div>
+<script type="module">
+// 1) Substitua os valores abaixo pelo firebaseConfig do Console Firebase.
+const firebaseConfig = {
+  apiKey: "AIzaSyBDL8riwzVztVylzQUPnY_FXnNTD7Y8lms",
+  authDomain: "volleyball-legends-site.firebaseapp.com",
+  projectId: "volleyball-legends-site",
+  storageBucket: "volleyball-legends-site.firebasestorage.app",
+  messagingSenderId: "654831173361",
+  appId: "1:654831173361:web:7208efec67f2e503c0b350"
+};
+// 2) Depois do primeiro login, substitua ADMIN_UID_AQUI pelo seu UID.
+const ADMIN_UID = "uqy2wnJIJOWWTNptvwdxATqtv7j1";
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
+import { getFirestore, doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
+import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js";
+const app=initializeApp(firebaseConfig), db=getFirestore(app), auth=getAuth(app), provider=new GoogleAuthProvider(), contentRef=doc(db,"site","content");
+let state={discord:"",updated:"",codes:[],news:[]},isAdmin=false,dirty=false,loaded=false;
+function el(t,c,x){let e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}function toast(t){let n=document.getElementById('toast');n.textContent=t;n.className='show';setTimeout(()=>n.className='',1600)}function safeUrl(u){return /^https:\/\/[^\s]+$/.test(u||'')}function copy(text){navigator.clipboard?.writeText(text).then(()=>toast('Código copiado! ✅')).catch(()=>toast('Copie manualmente'))}
+function markDirty(){dirty=true;render()}
+function render(){let d=document.getElementById('discordBtn');if(safeUrl(state.discord)){d.href=state.discord;d.textContent='💬 Entrar no Discord';d.classList.remove('off')}else{d.removeAttribute('href');d.textContent='💬 Discord em breve';d.classList.add('off')}
+let cBox=document.getElementById('codes');cBox.innerHTML='';let list=state.codes.map((c,i)=>({c,i})).sort((a,b)=>(a.c.expired?1:0)-(b.c.expired?1:0));if(!list.length)cBox.appendChild(el('div','card empty','Nenhum código no momento. Fique de olho na live! 👀'));list.forEach(o=>{let c=o.c,card=el('div','card code'+(c.expired?' expired':'')),main=el('div','main'),line=el('div');line.appendChild(el('code',null,c.code));line.appendChild(el('span','tag '+(c.expired?'bad':'ok'),c.expired?'EXPIRADO':'ATIVO'));main.appendChild(line);if(c.reward)main.appendChild(el('span','reward',c.reward));card.appendChild(main);let b=el('button','btn','📋 Copiar');if(c.expired)b.disabled=true;b.onclick=()=>copy(c.code);card.appendChild(b);if(isAdmin){let a=el('div','actions'),t=el('button','btn alt sm',c.expired?'Reativar':'Marcar como expirado'),r=el('button','btn alt sm','Remover');t.onclick=()=>{c.expired=!c.expired;markDirty()};r.onclick=()=>{state.codes.splice(o.i,1);markDirty()};a.append(t,r);card.appendChild(a)}cBox.appendChild(card)});
+let nBox=document.getElementById('news');nBox.innerHTML='';if(!state.news.length)nBox.appendChild(el('div','card empty','As novidades da próxima atualização aparecem aqui.'));state.news.forEach((n,i)=>{let card=el('div','card news');card.appendChild(el('h3',null,n.title));if(n.date){let dt=new Date(n.date);card.appendChild(el('time',null,isNaN(dt)?n.date:dt.toLocaleDateString('pt-BR')))}if(n.text)card.appendChild(el('p',null,n.text));if(isAdmin){let a=el('div','actions'),r=el('button','btn alt sm','Remover');r.onclick=()=>{state.news.splice(i,1);markDirty()};a.appendChild(r);card.appendChild(a)}nBox.appendChild(card)});document.getElementById('foot').textContent=state.updated?'Atualizado em '+new Date(state.updated).toLocaleString('pt-BR'):loaded?'':'Carregando conteúdo…';if(isAdmin)renderAdmin();else{let box=document.getElementById('admin');box.className='';box.innerHTML=''}}
+function renderAdmin(){let box=document.getElementById('admin');box.className='on';box.innerHTML='';box.appendChild(el('h2',null,'🔧 Painel do dono'));box.appendChild(el('p',null,'Conta autenticada: '+(auth.currentUser?.email||'')));let out=el('button','btn alt sm','Sair');out.onclick=()=>signOut(auth);box.appendChild(out);box.appendChild(el('h3',null,'Link do Discord'));let di=el('input');di.placeholder='https://discord.gg/seu-convite';di.value=state.discord;di.oninput=()=>{state.discord=di.value.trim();dirty=true};box.appendChild(di);box.appendChild(el('h3',null,'Novo código'));let ci=el('input');ci.placeholder='Código (ex.: LEGENDS2026)';let ri=el('input');ri.placeholder='Recompensa (ex.: 500 moedas)';let cb=el('button','btn','➕ Adicionar código');cb.onclick=()=>{let v=ci.value.trim();if(!v){ci.focus();return}state.codes.unshift({code:v,reward:ri.value.trim(),expired:false});markDirty()};box.append(ci,ri,cb);box.appendChild(el('h3',null,'Nova novidade'));let ti=el('input');ti.placeholder='Título (ex.: Atualização 1.5)';let tx=el('textarea');tx.rows=4;tx.placeholder='Texto da novidade';let nb=el('button','btn','➕ Adicionar novidade');nb.onclick=()=>{let v=ti.value.trim();if(!v){ti.focus();return}state.news.unshift({title:v,text:tx.value.trim(),date:new Date().toISOString().slice(0,10)});markDirty()};box.append(ti,tx,nb);let row=el('div','row');row.style.marginTop='18px';let pb=el('button','btn','🚀 Publicar alterações');pb.onclick=publish;row.appendChild(pb);box.appendChild(row);let m=el('p');m.id='msg';m.textContent=dirty?'Você tem alterações não publicadas.':'Edite e clique em publicar. UID: '+auth.currentUser.uid;box.appendChild(m)}
+async function publish(){let m=document.getElementById('msg');m.textContent='Publicando…';state.updated=new Date().toISOString();try{await setDoc(contentRef,state);dirty=false;m.textContent='Publicado!';toast('Publicado com sucesso!')}catch(e){m.textContent='Erro ao publicar: '+e.message;console.error(e)}}
+async function loadContent(){try{let snap=await getDoc(contentRef);if(snap.exists())state=snap.data();else state={discord:'',updated:'',codes:[],news:[]};state.codes=state.codes||[];state.news=state.news||[];state.discord=state.discord||''}catch(e){console.error(e);toast('Falha ao carregar conteúdo')}loaded=true;render()}
+function renderLogin(){let box=document.getElementById('admin');box.className='on';box.innerHTML='';box.appendChild(el('h2',null,'🔐 Área administrativa'));box.appendChild(el('p',null,'Faça login com a conta Google autorizada.'));let b=el('button','btn','Entrar com Google');b.onclick=async()=>{try{await signInWithPopup(auth,provider)}catch(e){toast('Erro no login: '+e.message)}};box.appendChild(b)}
+render();loadContent();onAuthStateChanged(auth,user=>{isAdmin=!!user&&user.uid===ADMIN_UID&&ADMIN_UID!=='ADMIN_UID_AQUI';if(user&&!isAdmin){document.getElementById('admin').className='on';document.getElementById('admin').innerHTML='';document.getElementById('admin').appendChild(el('p',null,'Login feito, mas esta conta ainda não está autorizada como administradora. UID: '+user.uid));let b=el('button','btn alt','Sair');b.onclick=()=>signOut(auth);document.getElementById('admin').appendChild(b)}else if(isAdmin)render();else renderLogin()});
+</script></body></html>
